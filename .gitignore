@@ -1,0 +1,4 @@
+# Real secrets never live in this repo. Keep it that way.
+.env
+*.dump
+*.sql.gz
